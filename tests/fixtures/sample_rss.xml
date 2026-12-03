@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Expansión (fixture de pruebas)</title>
+    <link>https://expansion.mx</link>
+    <description>Feed de ejemplo para pruebas sin internet</description>
+    <language>es-mx</language>
+    <item>
+      <title>La bolsa mexicana sube tras el recorte de tasas</title>
+      <link>https://expansion.mx/mercados/2026/11/02/bolsa-sube-recorte-tasas</link>
+      <description><![CDATA[El <b>IPC</b> ganó 1.2% y los inversionistas celebraron la decisión de Banxico.]]></description>
+      <category>Mercados</category>
+      <category>Banxico</category>
+      <pubDate>Mon, 02 Nov 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="false">test-001</guid>
+    </item>
+    <item>
+      <title>Inflación preocupa a los mercados y presiona al peso</title>
+      <link>https://expansion.mx/economia/2026/11/02/inflacion-preocupa-mercados</link>
+      <description>El INPC sorprendió al alza y el tipo de cambio reaccionó con volatilidad.</description>
+      <category>Economía</category>
+      <pubDate>Mon, 02 Nov 2026 18:30:00 GMT</pubDate>
+      <guid isPermaLink="false">test-002</guid>
+    </item>
+    <item>
+      <title>La bolsa mexicana sube tras el recorte de tasas</title>
+      <link>https://expansion.mx/mercados/2026/11/02/bolsa-sube-recorte-tasas?utm_source=twitter&amp;utm_medium=social</link>
+      <description>Nota duplicada con parámetros de rastreo.</description>
+      <category>Mercados</category>
+      <pubDate>Mon, 02 Nov 2026 15:05:00 GMT</pubDate>
+      <guid isPermaLink="false">test-003</guid>
+    </item>
+    <item>
+      <title>Empresas anuncian inversiones por 2,000 millones de dólares</title>
+      <link>https://expansion.mx/empresas/2026/11/03/inversiones-2000-millones</link>
+      <description>Se espera la creación de empleos en el norte del país.</description>
+      <category>Empresas</category>
+    </item>
+  </channel>
+</rss>
