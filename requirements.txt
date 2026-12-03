@@ -1,0 +1,30 @@
+# Financial News Sentiment Monitor
+# Dependencias del proyecto (Python 3.11+).
+#
+# Instalación en Windows PowerShell:
+#   python -m venv venv
+#   .\venv\Scripts\Activate.ps1
+#   pip install -r requirements.txt
+
+# --- Datos y cálculo numérico ---
+pandas>=2.1,<4.0
+numpy>=1.26,<3.0
+scipy>=1.11,<2.0
+statsmodels>=0.14,<1.0
+
+# --- Noticias y mercado ---
+feedparser>=6.0.11,<7.0
+requests>=2.31,<3.0
+yfinance>=0.2.40,<2.0
+
+# --- NLP ---
+# transformers 4.x y 5.x son compatibles con el código (pipeline top_k=None).
+transformers>=4.40,<6.0
+torch>=2.2
+
+# --- Dashboard ---
+streamlit>=1.50,<2.0
+plotly>=5.20,<8.0
+
+# --- Pruebas ---
+pytest>=8.0,<10.0
